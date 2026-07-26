@@ -40,7 +40,7 @@ herdr server reload-config
 
 ## 4. Monitor
 
-**Telegram:** send `/status`, then `/agents`, `/read`, or `/reply` to your bot.
+**Telegram:** send `/start` for a clickable dashboard of every running agent. Select an agent to read its recent output and send your next message; larger herds include Previous and Next buttons.
 
 **Web app** (phone): open [herdr-remote.pages.dev](https://herdr-remote.pages.dev), tap ⚙, and paste the tunnel URL.
 
